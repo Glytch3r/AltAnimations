@@ -1,0 +1,8 @@
+Sandbox_EN = {
+
+
+    Sandbox_KillCell = "Alt Animations",
+	Sandbox_KillCell_strList  = "List of firearms that will use Alt Animations.",
+	Sandbox_KillCell_strList_tooltip  = "Use ; as delimiter. You may add modded weapons.",
+
+}

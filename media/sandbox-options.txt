@@ -1,0 +1,8 @@
+VERSION = 1,
+
+
+option KillCell.strList
+{
+	type = string, default = Base.Shotgun;Base.M4_14_5,
+	page = KillCell, translation = KillCell_strList,
+}
